@@ -1,0 +1,5 @@
+{
+  "name": "Hunger Rush",
+  "description": "An energetic and modern food ordering system. Users can browse the menu, get AI-powered meal suggestions, place orders, and track their status. Administrators can manage the menu and oversee all incoming orders.",
+  "requestFramePermissions": []
+}
